@@ -1,0 +1,1 @@
+--pizzas.register_pizza("community_pizza", {description = "Pizza name, \n Author=",mesh = "pizzas_big.obj",tiles = {"pizzas_texturename.png"},palette = nil})
